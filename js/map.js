@@ -197,11 +197,23 @@ export async function createMap(el, opts) {
     caps.selectAll(".cap-label").attr("font-size", 14 / u / k).attr("dx", 9 / u / k).attr("dy", 4.5 / u / k);
   }
 
+  // The part of the drawing actually on screen (in viewBox units). With "meet", a tall phone
+  // screen shows extra space above and below the viewBox; zooming should use all of it.
+  function visible() {
+    const r = svg.node().getBoundingClientRect();
+    if (!r.width || !r.height) return [[0, 0], [v.W, v.H]];
+    const u = Math.min(r.width / v.W, r.height / v.H);
+    const w = r.width / u, h = r.height / u;
+    const x0 = (v.W - w) / 2, y0 = (v.H - h) / 2;
+    return [[x0, y0], [x0 + w, y0 + h]];
+  }
+  function fitExtents() {
+    const [[x0, y0], [x1, y1]] = visible();
+    zoom.extent([[x0, y0], [x1, y1]]).translateExtent([[Math.min(0, x0), Math.min(0, y0)], [Math.max(v.W, x1), Math.max(v.H, y1)]]);
+  }
   const zoom = d3
     .zoom()
     .scaleExtent([1, opts.maxZoom || 18])
-    .extent([[0, 0], [v.W, v.H]])
-    .translateExtent([[0, 0], [v.W, v.H]])
     .on("zoom", (e) => {
       k = e.transform.k;
       g.attr("transform", e.transform);
@@ -276,8 +288,10 @@ export async function createMap(el, opts) {
       if (!isFinite(x0)) return;
       const padX = Math.max(30, (x1 - x0) * 0.25), padY = Math.max(30, (y1 - y0) * 0.25);
       x0 -= padX; x1 += padX; y0 -= padY; y1 += padY;
-      const kk = Math.max(1, Math.min(maxK, Math.min(v.W / (x1 - x0), v.H / (y1 - y0))));
-      const tr = d3.zoomIdentity.translate(v.W / 2, v.H / 2).scale(kk).translate(-(x0 + x1) / 2, -(y0 + y1) / 2);
+      fitExtents();
+      const [[vx0, vy0], [vx1, vy1]] = visible();
+      const kk = Math.max(1, Math.min(maxK, Math.min((vx1 - vx0) / (x1 - x0), (vy1 - vy0) / (y1 - y0))));
+      const tr = d3.zoomIdentity.translate((vx0 + vx1) / 2, (vy0 + vy1) / 2).scale(kk).translate(-(x0 + x1) / 2, -(y0 + y1) / 2);
       (duration ? svg.transition().duration(duration) : svg).call(zoom.transform, tr);
     },
     setHome(ids) {
@@ -286,12 +300,13 @@ export async function createMap(el, opts) {
     resize,
   };
 
+  fitExtents();
   if (opts.focus) ctl.focus(opts.focus);
   // Wait a frame so the SVG has its on-screen size before computing marker sizes.
   await new Promise((r) => requestAnimationFrame(r));
   if (opts.zoomTo) ctl.zoomTo(opts.zoomTo, { maxK: opts.maxZoomTo || 6 });
   resize();
-  const ro = new ResizeObserver(() => resize());
+  const ro = new ResizeObserver(() => { fitExtents(); resize(); });
   ro.observe(svg.node());
   return ctl;
 }
