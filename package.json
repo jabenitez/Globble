@@ -1,0 +1,23 @@
+{
+  "name": "globble",
+  "version": "1.0.0",
+  "description": "Globble: a family geography game",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@fontsource/rubik": "^5.3.0",
+    "@fontsource/unbounded": "^5.3.0",
+    "all-the-cities": "^3.1.0",
+    "d3": "^7.9.2",
+    "flag-icons": "^7.6.0",
+    "topojson-client": "^3.1.0",
+    "topojson-server": "^3.0.1",
+    "topojson-simplify": "^3.0.3",
+    "world-atlas": "^2.0.2",
+    "world-countries": "^5.1.0"
+  }
+}

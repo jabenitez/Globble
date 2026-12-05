@@ -1,0 +1,107 @@
+{
+  "groups": [
+    {
+      "id": "africa", "kind": "world", "color": "mango",
+      "name": { "en": "Africa", "es": "África" },
+      "packs": [
+        { "id": "af-north", "name": { "en": "North Africa", "es": "Norte de África" }, "items": ["MA", "DZ", "TN", "LY", "EG", "SD"] },
+        { "id": "af-atlantic", "name": { "en": "Atlantic West", "es": "Oeste atlántico" }, "items": ["CV", "SN", "GM", "GW", "GN", "SL", "LR"] },
+        { "id": "af-sahel", "name": { "en": "The Sahel", "es": "El Sahel" }, "items": ["MR", "ML", "BF", "NE", "TD"] },
+        { "id": "af-guinea", "name": { "en": "Gulf of Guinea", "es": "Golfo de Guinea" }, "items": ["CI", "GH", "TG", "BJ", "NG", "CM"] },
+        { "id": "af-central", "name": { "en": "Central Africa", "es": "África central" }, "items": ["CF", "GQ", "GA", "ST", "CG", "CD", "AO"] },
+        { "id": "af-horn", "name": { "en": "Horn of Africa", "es": "Cuerno de África" }, "items": ["ER", "DJ", "ET", "SO", "SS"] },
+        { "id": "af-lakes", "name": { "en": "Great Lakes", "es": "Grandes Lagos" }, "items": ["KE", "UG", "RW", "BI", "TZ"] },
+        { "id": "af-south", "name": { "en": "Southern Africa", "es": "África austral" }, "items": ["ZA", "LS", "SZ", "BW", "NA", "ZW"] },
+        { "id": "af-southeast", "name": { "en": "Southeast & islands", "es": "Sureste e islas" }, "items": ["ZM", "MW", "MZ", "MG", "KM", "MU", "SC"] }
+      ]
+    },
+    {
+      "id": "asia", "kind": "world", "color": "coral",
+      "name": { "en": "Asia", "es": "Asia" },
+      "packs": [
+        { "id": "as-east", "name": { "en": "East Asia", "es": "Asia oriental" }, "items": ["CN", "MN", "KP", "KR", "JP"] },
+        { "id": "as-sea-main", "name": { "en": "Mekong countries", "es": "Países del Mekong" }, "items": ["MM", "TH", "LA", "KH", "VN"] },
+        { "id": "as-sea-islands", "name": { "en": "Southeast islands", "es": "Islas del sudeste" }, "items": ["MY", "SG", "BN", "ID", "PH", "TL"] },
+        { "id": "as-south", "name": { "en": "South Asia", "es": "Asia del sur" }, "items": ["IN", "PK", "BD", "NP", "BT", "LK", "MV"] },
+        { "id": "as-central", "name": { "en": "Central Asia", "es": "Asia central" }, "items": ["KZ", "UZ", "TM", "KG", "TJ", "AF"] },
+        { "id": "as-gulf", "name": { "en": "The Gulf", "es": "El Golfo" }, "items": ["IR", "IQ", "KW", "BH", "QA", "AE", "OM"] },
+        { "id": "as-levant", "name": { "en": "Arabia & the Levant", "es": "Arabia y el Levante" }, "items": ["SA", "YE", "JO", "IL", "PS", "LB", "SY"] },
+        { "id": "as-caucasus", "name": { "en": "Caucasus & Anatolia", "es": "Cáucaso y Anatolia" }, "items": ["TR", "GE", "AM", "AZ"] }
+      ]
+    },
+    {
+      "id": "europe", "kind": "world", "color": "grape",
+      "name": { "en": "Europe", "es": "Europa" },
+      "packs": [
+        { "id": "eu-west", "name": { "en": "Western Europe", "es": "Europa occidental" }, "items": ["FR", "BE", "NL", "DE", "CH", "AT"] },
+        { "id": "eu-north", "name": { "en": "Nordics & British Isles", "es": "Nórdicos e islas británicas" }, "items": ["IS", "NO", "SE", "FI", "DK", "GB", "IE"] },
+        { "id": "eu-south", "name": { "en": "Southern Europe", "es": "Europa del sur" }, "items": ["PT", "ES", "IT", "GR", "CY"] },
+        { "id": "eu-tiny", "name": { "en": "Tiny countries", "es": "Países diminutos" }, "items": ["AD", "MC", "LI", "LU", "SM", "VA", "MT"] },
+        { "id": "eu-central", "name": { "en": "Central Europe", "es": "Europa central" }, "items": ["PL", "CZ", "SK", "HU", "SI"] },
+        { "id": "eu-balkans", "name": { "en": "The Balkans", "es": "Los Balcanes" }, "items": ["HR", "BA", "RS", "ME", "AL", "MK", "BG", "RO"] },
+        { "id": "eu-east", "name": { "en": "Baltics & the East", "es": "Bálticos y el este" }, "items": ["EE", "LV", "LT", "BY", "UA", "MD", "RU"] }
+      ]
+    },
+    {
+      "id": "north-america", "kind": "world", "color": "lime",
+      "name": { "en": "North America", "es": "Norteamérica" },
+      "packs": [
+        { "id": "na-big", "name": { "en": "The big three", "es": "Los tres grandes" }, "items": ["CA", "US", "MX"] },
+        { "id": "na-central", "name": { "en": "Central America", "es": "Centroamérica" }, "items": ["GT", "BZ", "SV", "HN", "NI", "CR", "PA"] },
+        { "id": "na-greater", "name": { "en": "Big Caribbean islands", "es": "Grandes islas del Caribe" }, "items": ["CU", "JM", "HT", "DO", "BS"] },
+        { "id": "na-lesser", "name": { "en": "Small Caribbean islands", "es": "Pequeñas islas del Caribe" }, "items": ["AG", "KN", "DM", "LC", "VC", "BB", "GD", "TT"] }
+      ]
+    },
+    {
+      "id": "south-america", "kind": "world", "color": "tangerine",
+      "name": { "en": "South America", "es": "Sudamérica" },
+      "packs": [
+        { "id": "sa-north", "name": { "en": "North & the Andes", "es": "Norte y los Andes" }, "items": ["CO", "VE", "GY", "SR", "EC", "PE"] },
+        { "id": "sa-south", "name": { "en": "The South", "es": "El sur" }, "items": ["BR", "BO", "PY", "UY", "AR", "CL"] }
+      ]
+    },
+    {
+      "id": "oceania", "kind": "world", "color": "aqua",
+      "name": { "en": "Oceania", "es": "Oceanía" },
+      "packs": [
+        { "id": "oc-big", "name": { "en": "Australia & Melanesia", "es": "Australia y Melanesia" }, "items": ["AU", "NZ", "PG", "SB", "VU", "FJ"] },
+        { "id": "oc-islands", "name": { "en": "Pacific islands", "es": "Islas del Pacífico" }, "items": ["PW", "FM", "MH", "NR", "KI", "TV", "WS", "TO"] }
+      ]
+    },
+    {
+      "id": "canada", "kind": "subdivision", "color": "cherry",
+      "name": { "en": "Canada", "es": "Canadá" },
+      "unit": { "en": "provinces & territories", "es": "provincias y territorios" },
+      "packs": [
+        { "id": "ca-west", "name": { "en": "West & Prairies", "es": "Oeste y praderas" }, "items": ["CA-BC", "CA-AB", "CA-SK", "CA-MB"] },
+        { "id": "ca-east", "name": { "en": "Central & Atlantic", "es": "Centro y Atlántico" }, "items": ["CA-ON", "CA-QC", "CA-NB", "CA-NS", "CA-PE", "CA-NL"] },
+        { "id": "ca-north", "name": { "en": "The North", "es": "El norte" }, "items": ["CA-YT", "CA-NT", "CA-NU"] }
+      ]
+    },
+    {
+      "id": "usa", "kind": "subdivision", "color": "sky",
+      "name": { "en": "United States", "es": "Estados Unidos" },
+      "unit": { "en": "states", "es": "estados" },
+      "packs": [
+        { "id": "us-newengland", "name": { "en": "New England", "es": "Nueva Inglaterra" }, "items": ["US-ME", "US-NH", "US-VT", "US-MA", "US-RI", "US-CT"] },
+        { "id": "us-midatlantic", "name": { "en": "Mid-Atlantic", "es": "Atlántico medio" }, "items": ["US-NY", "US-NJ", "US-PA", "US-DE", "US-MD"] },
+        { "id": "us-southeast", "name": { "en": "Southeast", "es": "Sureste" }, "items": ["US-VA", "US-WV", "US-NC", "US-SC", "US-GA", "US-FL"] },
+        { "id": "us-deepsouth", "name": { "en": "The South", "es": "El sur" }, "items": ["US-KY", "US-TN", "US-AL", "US-MS", "US-LA", "US-AR"] },
+        { "id": "us-lakes", "name": { "en": "Great Lakes", "es": "Grandes Lagos" }, "items": ["US-OH", "US-MI", "US-IN", "US-IL", "US-WI", "US-MN"] },
+        { "id": "us-plains", "name": { "en": "Great Plains", "es": "Grandes Llanuras" }, "items": ["US-IA", "US-MO", "US-KS", "US-NE", "US-SD", "US-ND", "US-OK"] },
+        { "id": "us-southwest", "name": { "en": "Southwest", "es": "Suroeste" }, "items": ["US-TX", "US-NM", "US-AZ", "US-NV", "US-UT"] },
+        { "id": "us-mountain", "name": { "en": "Mountain West", "es": "Montañas del oeste" }, "items": ["US-CO", "US-WY", "US-MT", "US-ID"] },
+        { "id": "us-pacific", "name": { "en": "Pacific", "es": "Pacífico" }, "items": ["US-WA", "US-OR", "US-CA", "US-AK", "US-HI"] }
+      ]
+    }
+  ],
+  "themes": [
+    { "id": "world-mix", "icon": "globe", "name": { "en": "World mix", "es": "Mezcla mundial" }, "desc": { "en": "20 random countries from everywhere", "es": "20 países al azar de todo el mundo" }, "rule": "random", "count": 20 },
+    { "id": "tricky", "icon": "trap", "name": { "en": "Trick capitals", "es": "Capitales trampa" }, "desc": { "en": "The capital isn't the famous city", "es": "La capital no es la ciudad famosa" }, "items": ["AU", "CA", "TR", "BR", "CH", "NZ", "MA", "NG", "PK", "VN", "US", "ZA", "CI", "TZ", "KZ", "MM", "BZ", "IN", "EC", "CM", "AE", "CN", "BO"] },
+    { "id": "same-name", "icon": "twin", "name": { "en": "Same name", "es": "Mismo nombre" }, "desc": { "en": "Capitals named after their country", "es": "Capitales con el nombre de su país" }, "items": ["SG", "LU", "MC", "VA", "DJ", "KW", "GT", "PA", "MX", "SM", "TN", "DZ", "GW", "ST", "AD", "BR", "SV"] },
+    { "id": "islands", "icon": "island", "name": { "en": "Island nations", "es": "Países isla" }, "desc": { "en": "Countries with no land borders", "es": "Países sin fronteras terrestres" }, "rule": "island" },
+    { "id": "landlocked", "icon": "lock", "name": { "en": "Landlocked", "es": "Sin salida al mar" }, "desc": { "en": "No coastline at all", "es": "Sin costa" }, "rule": "landlocked" },
+    { "id": "giants", "icon": "giant", "name": { "en": "Giants", "es": "Gigantes" }, "desc": { "en": "The 12 biggest countries", "es": "Los 12 países más grandes" }, "rule": "largest", "count": 12 },
+    { "id": "tiny", "icon": "tiny", "name": { "en": "Tiny ones", "es": "Diminutos" }, "desc": { "en": "The 12 smallest countries", "es": "Los 12 países más pequeños" }, "rule": "smallest", "count": 12 }
+  ]
+}
