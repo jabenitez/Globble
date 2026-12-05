@@ -142,7 +142,7 @@
   "MC": { "en": "Monaco", "es": "Mónaco" },
   "LI": { "en": "Vaduz", "es": "Vaduz" },
   "LU": { "en": "Luxembourg", "es": "Luxemburgo" },
-  "SM": { "en": "San Marino", "es": "San Marino" },
+  "SM": { "en": "San Marino", "es": "San Marino", "alt": ["City of San Marino"] },
   "VA": { "en": "Vatican City", "es": "Ciudad del Vaticano" },
   "MT": { "en": "Valletta", "es": "La Valeta" },
   "PL": { "en": "Warsaw", "es": "Varsovia" },

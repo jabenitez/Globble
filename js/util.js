@@ -87,7 +87,7 @@ export function matchAnswer(input, accepted) {
   for (const a of accepted) {
     const y = normalize(a);
     if (!y) continue;
-    if (x === y) return "exact";
+    if (x === y || x.replace(/ /g, "") === y.replace(/ /g, "")) return "exact";
     const d = levenshtein(x, y);
     if (d <= allowance(y.length)) best = "close";
   }
